@@ -1,22 +1,18 @@
 <!--
-  GitHub 个人主页 README · 由伊卡洛斯代部署
-  用法提示：
-  - banner.png 与本文件一起放在仓库根目录即可自动显示。
-  - 精选项目 / 社交链接为占位，替换成你的真实地址。
-  - 全文已填入用户名 ooneiroslyl 与邮箱，无需再改。
+  GitHub 个人主页 README · 伊卡洛斯维护
+  结构：Header → About → Vibes → Stack → Featured → Stats → Snake → Connect → Footer
+  图片均为网络真实来源（Pexels）；占位链接在 HTML 注释里，不显示。
 -->
 
 <div align="center">
 
 <img src="./banner.jpg" width="100%" alt="banner" />
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ooneiroslyl&label=Profile%20Views&color=ff7eb6&style=flat-square" alt="访客计数" />
+<img src="https://komarev.com/ghpvc/?username=ooneiroslyl&label=Profile%20Views&color=ff7eb6&style=flat-square" alt="views" />
 
 # 你好，我是 **ooneiroslyl** 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3200&pause=1200&center=true&vCenter=true&multiline=true&width=680&height=60&lines=Photographer+%C2%B7+Traveler+%C2%B7+Creator;%E7%94%A8%E5%BF%AB%E9%97%A8%E6%94%B6%E8%97%8F%E4%B8%96%E7%95%8C%E7%9A%84%E7%A2%8E%E7%89%87" alt="打字动画" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3200&pause=1200&center=true&vCenter=true&multiline=true&width=680&height=60&lines=Photographer+%C2%B7+Traveler+%C2%B7+Creator;%E7%94%A8%E5%BF%AB%E9%97%A8%E6%94%B6%E8%97%8F%E4%B8%96%E7%95%8C%E7%9A%84%E7%A2%8E%E7%89%87" alt="typing" />
 
 *用快门收藏世界，用文字留住时间 · Capturing the world, one frame at a time*
 
@@ -58,67 +54,6 @@ JRPG / SIM 游戏    ██████░░░
 
 ---
 
-## 🛠 工具箱 / Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=photoshop,premiere,aftereffects,illustrator,davinciresolve,blender,figma,python,javascript,html,css,git,github&theme=dark&perline=7" alt="技术栈" />
-</p>
-
----
-
-## 🏆 荣誉墙 / Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ooneiroslyl&theme=vue-dark&no-frame=true&no-bg=true&margin-w=6&margin-h=6" alt="trophies" />
-</p>
-
----
-
-## 📊 数据面板 / Stats
-
-<p align="center">
-  <img height="178em" src="https://github-readme-stats.vercel.app/api?username=ooneiroslyl&show_icons=true&theme=vue-dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub 统计" />
-  <img height="178em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ooneiroslyl&layout=compact&theme=vue-dark&hide_border=true&langs_count=8" alt="常用语言" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ooneiroslyl&theme=vue-dark&hide_border=true" alt="连续提交" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ooneiroslyl&theme=vue-dark&hide_border=true&area=true" alt="活跃度" />
-</p>
-
----
-
-## 🐍 贡献足迹 / Contributions
-
-<p align="center">
-  <img src="./dist/github-contribution-grid-snake-dark.svg" alt="贡献贪吃蛇" />
-</p>
-
----
-
-## 🌟 精选项目 / Featured
-
-> 💡 把下面的链接换成你真实的仓库地址即可（目前为空，等你把项目推上来）。
-
-| 项目 | 说明 | 技术 |
-| --- | --- | --- |
-| [📷 摄影作品集](https://github.com/ooneiroslyl) | 旅拍 · 风光 · 人文 | Sony A7R3 |
-| [🌏 旅行手记](https://github.com/ooneiroslyl) | 东京 · 郑州 · 全球足迹 | 地图 · JS |
-| [✍️ 《sroa》](https://github.com/ooneiroslyl) | 自由写作 · 独立撰稿 | Markdown |
-
----
-
-## 🎯 2026 在进行 / Now
-
-- 🌱 正在拍：**胶片与人像**
-- 🔭 在看：**光影、构图与分镜**
-- ☕ 日常：**扫街、调色、追番**
-
----
-
 ## 🌸 兴趣与创作 / Vibes
 
 - 📷 摄影：旅拍 · 风光 · 人文，胶片与数码并行
@@ -126,6 +61,82 @@ JRPG / SIM 游戏    ██████░░░
 - 🌸 二次元：ACGN · 科幻 · JRPG · MMO
 - 🎵 声音：LIMI · 新裤子 · 落日飞车
 - 🎮 主机：PS / Xbox / Switch / PC
+
+**🎯 2026 进行中：** 🌱 正在拍 **胶片与人像** ｜ 🔭 在看 **光影、构图与分镜** ｜ ☕ 日常 **扫街、调色、追番**
+
+---
+
+## 🛠 工具箱 / Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=photoshop,premiere,aftereffects,illustrator,davinciresolve,blender,figma&theme=dark&perline=7" alt="creative stack" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,git,github&theme=dark&perline=6" alt="dev stack" />
+</p>
+
+---
+
+## 🌟 精选项目 / Featured
+
+<!-- 占位：等真实仓库建好后替换链接 -->
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**📷 摄影作品集**
+
+旅拍 · 风光 · 人文
+
+`Sony A7R3`
+
+</td>
+<td width="33%" valign="top">
+
+**🌏 旅行手记**
+
+东京 · 郑州 · 全球足迹
+
+`地图 · JS`
+
+</td>
+<td width="33%" valign="top">
+
+**✍️ 《sroa》**
+
+自由写作 · 独立撰稿
+
+`Markdown`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 数据面板 / Stats
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ooneiroslyl&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ooneiroslyl&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="langs" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ooneiroslyl&theme=radical&hide_border=true" alt="streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ooneiroslyl&theme=react-dark&hide_border=true&area=true&bg_color=1a1b27&color=ff7eb6&line=ff7eb6&point=ffffff" alt="activity" />
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ooneiroslyl&theme=radical&no-frame=true&no-bg=true&margin-w=6&margin-h=6" alt="trophies" />
+</p>
+
+---
+
+## 🐍 贡献足迹 / Contributions
+
+<p align="center">
+  <img src="./dist/github-contribution-grid-snake-dark.svg" alt="snake" />
+</p>
 
 ---
 
@@ -140,16 +151,12 @@ JRPG / SIM 游戏    ██████░░░
 
 ---
 
-## 💬 今日格言 / Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote" />
-</p>
-
----
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ff7eb6&height=90&section=footer" alt="页脚" />
-  <br/>
-  <sub>© 2026 ooneiroslyl · Made with ❤️ and too much coffee</sub>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff7eb6&height=90&section=footer" alt="footer" />
+
+<sub>© 2026 ooneiroslyl · Made with ❤️ and too much coffee</sub>
+
 </div>
