@@ -1,8 +1,8 @@
-<!-- minimal profile -->
+<!-- banner: Pexels photo 36617873, real online photography -->
 
 <div align="center">
 
-<img src="./banner.jpg" width="100%" alt="" />
+<img src="https://images.pexels.com/photos/36617873/pexels-photo-36617873.jpeg?auto=compress&cs=tinysrgb&w=1600&h=533&fit=crop" width="100%" alt="pink and blue evening sky" />
 
 # ooneiroslyl
 
@@ -18,26 +18,17 @@ photographer · traveler · writer — capturing the world, one frame at a time
 
 ### about
 
-- photographer & partner at **方可成像** studio
-- author of *sroa* — independent writing
-- based in **tokyo / zhengzhou**, passport filling up
-- gear: sony a7r3, full frame kit
+- photographer and partner at **fangke imaging**
+- independent writer, author of *sroa*
+- based in **tokyo / zhengzhou**
+- sony a7r3 · 14–24 / 24–70 / 70–200 / 50 mm
 
 ### stack
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=photoshop,lightroom,premiere,davinciresolve,figma,python&theme=dark&perline=6" alt="stack" />
-</a>
-
-### stats
-
-<p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=ooneiroslyl&show_icons=true&theme=radical&hide_border=true&hide_title=true&bg_color=00000000" alt="stats" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ooneiroslyl&layout=compact&theme=radical&hide_border=true&hide_title=true&bg_color=00000000&langs_count=6" alt="langs" />
-</p>
+<img src="https://skillicons.dev/icons?i=photoshop,premiere,figma,python&theme=dark&perline=4" alt="photoshop, premiere, figma, python" />
 
 <br/>
 
 <div align="center">
-  <sub>© 2026 — made with ❤ and too much coffee</sub>
+  <sub>© 2026 ooneiroslyl</sub>
 </div>
